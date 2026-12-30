@@ -2,6 +2,17 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-30-tax-year",
+      "date": "2026-12-30",
+      "category": "שותפות בתורה",
+      "title": "סוף שנת המס 2026: תורמים לתורה וממצים את הטבת המס",
+      "summary": "מדריך מעשי לסעיף 46: 35% זיכוי ליחידים הזכאים לכך, דוגמאות בסכומים, מערכת תרומות ישראל החדשה וקישורים לתרומה.",
+      "image": "/assets/year-end-2026.png",
+      "source": "רשות המסים בישראל – סעיף 46 ומערכת תרומות ישראל",
+      "url": "/year-end-2026/",
+      "linkLabel": "לכתבה המלאה ולתרומה"
+    },
+    {
       "id": "2026-12-29-torah",
       "date": "2026-12-29",
       "category": "לימוד תורה",
@@ -171,5 +182,5 @@
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02jMhauAXSefohLiCahfV7tH9TuzpZSpU27DB9u5kz7PmBJDYENux4M5YfHXaqEcZql&id=61598023019222"
     }
   ],
-  "revision": 6
+  "revision": 7
 }
