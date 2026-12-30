@@ -105,6 +105,19 @@
   ],
   "updates": [
     {
+      "id": "fb-pfbid0XVa8oFxV9GfZk61nxZSdhg8XENaYwTiJYDSHLpd9qt1W2WNYgffafHMFqbmqya3Rl",
+      "date": "2026-12-30",
+      "category": "חינוך ומדרשיות נוער",
+      "title": "כשלבחור יש במה, יש לו גם דרך",
+      "summary": "עדכון ממדרשיות הנוער על זיהוי חוזקות, מתן הזדמנויות קטנות להצלחה וחיבור הכישרון ללימוד תורה ולמידות טובות.",
+      "body": [
+        "בפוסט שפורסם היום בדף מוסדות בית שלמה, מודגש כיצד כישרונות כגון נגינה, ספורט, יצירה ועזרה לאחרים יכולים לסייע לבני נוער לפתח ביטחון, תחושת שייכות והתמדה במסגרת.",
+        "הפוסט מציע לזהות חוזקה אישית, לתת לה ביטוי במסגרת בטוחה ובהדרגה, לחבר אותה לתורה ולחסד, להעניק משוב ממוקד ולקיים מפגשים עקביים בליווי מדריך. מטרת הגישה היא לחזק את הנער ולעודד אותו להתקדם באמצעות הכוחות שכבר טמונים בו."
+      ],
+      "source": "הדף הרשמי של מוסדות בית שלמה – מדרשיות נוער",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0XVa8oFxV9GfZk61nxZSdhg8XENaYwTiJYDSHLpd9qt1W2WNYgffafHMFqbmqya3Rl&id=61598023019222"
+    },
+    {
       "id": "fb-pfbid0jDQNTAGEj625B6hMbJPh9sMevcKLT5hXdTFgCvEoY1ah2j5RRWKvHPT8HvBAFPTWl",
       "date": "2026-12-28",
       "category": "חינוך ומניעת נשירה",
@@ -198,5 +211,5 @@
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02jMhauAXSefohLiCahfV7tH9TuzpZSpU27DB9u5kz7PmBJDYENux4M5YfHXaqEcZql&id=61598023019222"
     }
   ],
-  "revision": 8
+  "revision": 9
 }
